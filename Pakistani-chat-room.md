@@ -1,5 +1,6 @@
 # Pakistani chat rooms FREE chat rooms in Pakistan
- http://www.pakidreamz.com/pakistani-chat-room/Looking for free Pakistani chat rooms then you are on right place join FREE Pakistani chat rooms without registration.
+ http://www.pakidreamz.com/pakistani-chat-room/
+Looking for free Pakistani chat rooms then you are on right place join FREE Pakistani chat rooms without registration.
 Pakistan has a very vast and broad culture. It has four provinces with four different languages. The national language is Urdu. Mostly Pakistani people use Urdu in even online chat rooms to communicate with other people.
 
 Mostly Pakistani from USA, UK, Canada, and Australia get in Pakistani chat rooms to communicate with them. Many Pakistanis know English language as well. Thus, if you only speed English you should not have a problem to chat with Pakistani people to have some fun. Have fun and make new Pakistani friends. Click on links and join FREE chat rooms without registration.
